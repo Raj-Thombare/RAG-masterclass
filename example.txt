@@ -1,0 +1,65 @@
+# Employee Leave Management System
+
+## Overview
+
+The Employee Leave Management System allows employees to apply for different types of leave. Employees can view their leave balance, submit leave requests, cancel requests, and track the approval status of their applications.
+
+## Leave Types
+
+The system supports the following leave types:
+
+- Casual Leave
+- Sick Leave
+- Earned Leave
+- Paternity Leave
+- Maternity Leave
+
+## Applying for Leave
+
+An employee must select a leave type, provide the start date and end date, and submit the leave request.
+
+The system validates the employee's available leave balance before creating the request.
+
+If the employee has sufficient balance, the leave request is created with a Pending status.
+
+If the employee does not have sufficient balance, the system rejects the request and displays an appropriate error message.
+
+## Approval Process
+
+After an employee submits a leave request, the request is sent to the employee's manager for approval.
+
+The manager can:
+
+1. Approve the request.
+2. Reject the request.
+
+When the manager approves the request, the leave balance is updated and the request status changes to Approved.
+
+When the manager rejects the request, the leave balance remains unchanged and the request status changes to Rejected.
+
+## Cancellation
+
+Employees can cancel a pending leave request.
+
+Approved leave requests can only be cancelled if the cancellation rules allow it.
+
+The system should update the request status after a successful cancellation.
+
+## Notifications
+
+Employees receive notifications when their leave request is:
+
+- Submitted
+- Approved
+- Rejected
+- Cancelled
+
+## Example
+
+Raj has 10 days of Casual Leave available.
+
+He applies for 3 days of Casual Leave from October 5 to October 7.
+
+The system checks his balance, confirms that he has sufficient leave, and creates a Pending leave request.
+
+After his manager approves the request, Raj's remaining Casual Leave balance becomes 7 days.
