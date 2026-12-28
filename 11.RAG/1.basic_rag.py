@@ -34,7 +34,7 @@ retriever = vector_store.as_retriever(
 # 6. Initialize LLM
 from langchain_groq import ChatGroq
 
-llm = ChatGroq(model_name="qwen/qwen3.8-27b")
+llm = ChatGroq(model_name="openai/gpt-oss-120b")
 
 # 7. create prompt template
 from langchain_core.prompts import PromptTemplate
